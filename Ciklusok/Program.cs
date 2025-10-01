@@ -65,6 +65,18 @@
 
             Console.WriteLine("Páros számok: " + paros);
             Console.WriteLine("Páratlan számok: " + paratlan);
+            //4
+            int hosszabb = 0;
+            string s = "";
+
+            while (s != "vége")
+            {
+                Console.Write("Adj meg egy szót: ");
+                s = Console.ReadLine();
+                if (s != "vége" && s.Length > 5) hosszabb++;
+            }
+
+            Console.WriteLine("5 karakternél hosszabb szavak száma: " + hosszabb);
         }
     }
 }
