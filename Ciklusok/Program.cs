@@ -77,6 +77,31 @@
             }
 
             Console.WriteLine("5 karakternél hosszabb szavak száma: " + hosszabb);
+            //5
+            int[] jegyek = new int[6];
+            int szam2, osszeg = 0, db2 = 0;
+
+            while (true)
+            {
+                Console.Write("Adj meg egy jegyet (1-5, -1 = vége): ");
+                szam2 = int.Parse(Console.ReadLine());
+                if (szam2 == -1) break;
+
+                if (szam2 >= 1 && szam2 <= 5)
+                {
+                    jegyek[szam2]++;
+                    osszeg += szam2;
+                    db2++;
+                }
+            }
+
+            if (db2 > 0)
+            {
+                Console.WriteLine("Átlag: " + (double)osszeg / db2);
+                for (int i1= 1; i1 <= 5; i1++)
+                    Console.WriteLine(i1 + " jegy: " + jegyek[i1]);
+
+            }
         }
     }
 }
