@@ -4,6 +4,7 @@
     {
         static void Main(string[] args)
         {
+            //1
             Console.Write("Adj meg egy számot: ");
             int a = int.Parse(Console.ReadLine());
             Console.Write("Adj meg egy másik számot: ");
@@ -17,6 +18,37 @@
             if (kulonbseg < 0) kulonbseg = 0;
 
             Console.WriteLine("Közöttük ennyi szám van: " + kulonbseg);
+            //2
+            int legtobbszor = 0, maxdb = 0;
+            int szam;
+
+            Console.WriteLine("Írj be számokat (0 = vége).");
+
+            while (true)
+            {
+                szam = int.Parse(Console.ReadLine());
+                if (szam == 0) break;
+
+                int db = 0;
+                int ujra = szam;
+
+                // újraszámlálás
+                Console.WriteLine("Írd be újra ugyanazt a számot, ha akarod (0 = kilépés)");
+                string be = Console.ReadLine();
+                while (be != "0")
+                {
+                    if (int.Parse(be) == szam) db++;
+                    be = Console.ReadLine();
+                }
+
+                if (db > maxdb)
+                {
+                    maxdb = db;
+                    legtobbszor = szam;
+                }
+            }
+
+            Console.WriteLine("Legtöbbször előforduló szám: " + legtobbszor);
         }
     }
 }
