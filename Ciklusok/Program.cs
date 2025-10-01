@@ -145,7 +145,51 @@
                     Console.Write("Adj meg egy szöveget: ");
                     string szo = Console.ReadLine();
                     for (int i4 = szo.Length - 1; i4 >= 0; i4--)
-                        Console.Write(szo[i]);
+                        Console.Write(szo[i4]);
+                    //9
+                    Console.Write("Adj meg egy számot: ");
+                    int n2 = int.Parse(Console.ReadLine());
+                    int db = 0, i6 = 2;
+
+                    while (i6 <= n2)
+                    {
+                        bool prim = true;
+                        int j = 2;
+                        while (j < i6)
+                        {
+                            if (i6 % j == 0) prim = false;
+                            j++;
+                        }
+                        if (prim) db++;
+                        i++;
+                    }
+
+                    Console.WriteLine("Prímszámok száma: " + db);
+                    //10
+                    string[] valaszok = { "kő", "papír", "olló" };
+                    Random r = new Random();
+                    int jatekos = 0, gep = 0, i7 = 0;
+
+                    while (i < 5)
+                    {
+                        Console.Write("Válassz (kő/papír/olló): ");
+                        string ja = Console.ReadLine();
+                        string g = valaszok[r.Next(3)];
+                        Console.WriteLine("Gép: " + g);
+
+                        if (ja == g) Console.WriteLine("Döntetlen");
+                        else if ((ja == "kő" && g == "olló") ||
+                                 (ja == "papír" && g == "kő") ||
+                                 (ja == "olló" && g == "papír"))
+                        { Console.WriteLine("Nyertél"); jatekos++; }
+                        else { Console.WriteLine("Gép nyert"); gep++; }
+
+                        i++;
+                    }
+
+                    if (jatekos > gep) Console.WriteLine("Te nyertél!");
+                    else if (gep > jatekos) Console.WriteLine("A gép nyert!");
+                    else Console.WriteLine("Döntetlen!");
                 }
             }
         }

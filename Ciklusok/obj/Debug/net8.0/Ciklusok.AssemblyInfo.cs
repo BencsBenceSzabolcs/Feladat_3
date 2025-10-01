@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Ciklusok")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5309ecd6a6d382c084144c7129594495411edb30")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+02db0ac6e40aa513daf6a8c727960679eb161b9a")]
 [assembly: System.Reflection.AssemblyProductAttribute("Ciklusok")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Ciklusok")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -3,3 +3,13 @@ C:\Users\Bence\source\repos\Ciklusok\Ciklusok\obj\Debug\net8.0\Ciklusok.Assembly
 C:\Users\Bence\source\repos\Ciklusok\Ciklusok\obj\Debug\net8.0\Ciklusok.AssemblyInfo.cs
 C:\Users\Bence\source\repos\Ciklusok\Ciklusok\obj\Debug\net8.0\Ciklusok.csproj.CoreCompileInputs.cache
 C:\Users\Bence\source\repos\Ciklusok\Ciklusok\obj\Debug\net8.0\Ciklusok.sourcelink.json
+C:\Users\Bence\source\repos\Ciklusok\Ciklusok\bin\Debug\net8.0\Ciklusok.exe
+C:\Users\Bence\source\repos\Ciklusok\Ciklusok\bin\Debug\net8.0\Ciklusok.deps.json
+C:\Users\Bence\source\repos\Ciklusok\Ciklusok\bin\Debug\net8.0\Ciklusok.runtimeconfig.json
+C:\Users\Bence\source\repos\Ciklusok\Ciklusok\bin\Debug\net8.0\Ciklusok.dll
+C:\Users\Bence\source\repos\Ciklusok\Ciklusok\bin\Debug\net8.0\Ciklusok.pdb
+C:\Users\Bence\source\repos\Ciklusok\Ciklusok\obj\Debug\net8.0\Ciklusok.dll
+C:\Users\Bence\source\repos\Ciklusok\Ciklusok\obj\Debug\net8.0\refint\Ciklusok.dll
+C:\Users\Bence\source\repos\Ciklusok\Ciklusok\obj\Debug\net8.0\Ciklusok.pdb
+C:\Users\Bence\source\repos\Ciklusok\Ciklusok\obj\Debug\net8.0\Ciklusok.genruntimeconfig.cache
+C:\Users\Bence\source\repos\Ciklusok\Ciklusok\obj\Debug\net8.0\ref\Ciklusok.dll
