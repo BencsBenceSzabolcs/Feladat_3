@@ -113,6 +113,25 @@
                         Console.WriteLine(n + " * " + i2 + " = " + eredmeny);
                     i2++;
                 }
+                //7
+                int i3 = 0;
+                while (i3 < 10)
+                {
+                    Console.Write("Adj meg egy számot: ");
+                    int szam3 = int.Parse(Console.ReadLine());
+
+                    Console.Write(szam3 + " -> ");
+                    if (szam3 >= 0) Console.Write("pozitív, ");
+                    else Console.Write("negatív, ");
+
+                    if (szam3 % 2 == 0) Console.Write("páros, ");
+                    else Console.Write("páratlan, ");
+
+                    if (szam3 % 3 == 0) Console.WriteLine("osztható 3-mal");
+                    else Console.WriteLine("nem osztható 3-mal");
+
+                    i++;
+                }
             }
         }
     }
