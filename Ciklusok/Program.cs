@@ -32,7 +32,6 @@
                 int db = 0;
                 int ujra = szam;
 
-                // újraszámlálás
                 Console.WriteLine("Írd be újra ugyanazt a számot, ha akarod (0 = kilépés)");
                 string be = Console.ReadLine();
                 while (be != "0")
@@ -49,6 +48,23 @@
             }
 
             Console.WriteLine("Legtöbbször előforduló szám: " + legtobbszor);
+            //3
+            int paros = 0, paratlan = 0;
+            int i = 0;
+
+            while (i < 10)
+            {
+                Console.Write("Adj meg egy számot: ");
+                int szam1 = int.Parse(Console.ReadLine());
+
+                if (szam1 % 2 == 0) paros++;
+                else paratlan++;
+
+                i++;
+            }
+
+            Console.WriteLine("Páros számok: " + paros);
+            Console.WriteLine("Páratlan számok: " + paratlan);
         }
     }
 }
