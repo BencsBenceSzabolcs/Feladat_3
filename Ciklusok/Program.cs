@@ -98,9 +98,21 @@
             if (db2 > 0)
             {
                 Console.WriteLine("Átlag: " + (double)osszeg / db2);
-                for (int i1= 1; i1 <= 5; i1++)
+                for (int i1 = 1; i1 <= 5; i1++)
                     Console.WriteLine(i1 + " jegy: " + jegyek[i1]);
 
+                //6
+                Console.Write("Adj meg egy számot (1-10): ");
+                int n = int.Parse(Console.ReadLine());
+
+                int i2 = 1;
+                while (i <= 10)
+                {
+                    int eredmeny = n * i2;
+                    if (eredmeny % 3 == 0)
+                        Console.WriteLine(n + " * " + i2 + " = " + eredmeny);
+                    i2++;
+                }
             }
         }
     }

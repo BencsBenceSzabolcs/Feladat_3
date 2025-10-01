@@ -1,0 +1,5 @@
+C:\Users\Bence\source\repos\Ciklusok\Ciklusok\obj\Debug\net8.0\Ciklusok.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Bence\source\repos\Ciklusok\Ciklusok\obj\Debug\net8.0\Ciklusok.AssemblyInfoInputs.cache
+C:\Users\Bence\source\repos\Ciklusok\Ciklusok\obj\Debug\net8.0\Ciklusok.AssemblyInfo.cs
+C:\Users\Bence\source\repos\Ciklusok\Ciklusok\obj\Debug\net8.0\Ciklusok.csproj.CoreCompileInputs.cache
+C:\Users\Bence\source\repos\Ciklusok\Ciklusok\obj\Debug\net8.0\Ciklusok.sourcelink.json
