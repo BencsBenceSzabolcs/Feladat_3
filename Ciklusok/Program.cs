@@ -131,6 +131,21 @@
                     else Console.WriteLine("nem osztható 3-mal");
 
                     i++;
+                    //8
+                    string j1 = "", j2 = "";
+
+                    while (j1 != j2)
+                    {
+                        Console.Write("Jelszó: ");
+                        j1 = Console.ReadLine();
+                        Console.Write("Ismét: ");
+                        j2 = Console.ReadLine();
+                    }
+
+                    Console.Write("Adj meg egy szöveget: ");
+                    string szo = Console.ReadLine();
+                    for (int i4 = szo.Length - 1; i4 >= 0; i4--)
+                        Console.Write(szo[i]);
                 }
             }
         }
